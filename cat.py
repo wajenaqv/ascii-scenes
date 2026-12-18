@@ -1,5 +1,5 @@
-# gnarp.py: gnarp gnarp, the green alien cat meme, as glowing ASCII: a map of letters, then colour poured in
-# run it: pip install numpy && python gnarp.py   (Ctrl+C to quit). gnarp.txt sits next to it.
+# cat.py: gnarp gnarp, the green alien cat meme, as glowing ASCII: a map of letters, then colour poured in
+# run it: pip install numpy && python cat.py   (Ctrl+C to quit). gnarp.txt sits next to it.
 from pathlib import Path
 import numpy as np
 
